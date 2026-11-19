@@ -1,3 +1,4 @@
+
 <div id="header" align="center">
   <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
   <h1 align="center">Hi 👋, I'm Sebastian (Huaritex)</h1>
@@ -63,11 +64,11 @@ Here are some of the technologies, languages, and frameworks I use to build secu
         </a>
         <br>Docker
       </td>
-       <td align="center" width="96">
+      <td align="center" width="96">
         <a href="#-technologies--tools">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="48" height="48" alt="AWS" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" width="48" height="48" alt="Cloudflare" />
         </a>
-        <br>AWS
+        <br>Cloudflare
       </td>
     </tr>
   </table>
