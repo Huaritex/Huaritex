@@ -1,0 +1,128 @@
+<svg width="860" height="220" viewBox="0 0 860 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #1a1b27; stroke: #2f3549; stroke-width: 1; }
+    .meta { font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', Consolas, monospace; font-size: 10px; fill: #565f89; letter-spacing: 2px; }
+    .meta-bright { font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', Consolas, monospace; font-size: 10px; fill: #7dcfff; letter-spacing: 2px; font-weight: 700; }
+    .tag { font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', Consolas, monospace; font-size: 10px; fill: #f7768e; letter-spacing: 2px; font-weight: 700; }
+
+    /* Tipografía principal hacker / stencil monoespaciada */
+    .title-main {
+      font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', Consolas, monospace;
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: 14px;
+      fill: #c0caf5;
+    }
+    .title-wire {
+      font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', Consolas, monospace;
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: 14px;
+      fill: none;
+      stroke: #7dcfff;
+      stroke-width: 1.2;
+      opacity: 0.45;
+    }
+    .title-glitch {
+      font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', Consolas, monospace;
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: 14px;
+      fill: #f7768e;
+      opacity: 0;
+      animation: glitchFlash 4.5s infinite;
+    }
+
+    .subtitle { font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', Consolas, monospace; font-size: 12px; fill: #7aa2f7; letter-spacing: 4px; font-weight: 700; }
+    .line { stroke: #2f3549; stroke-width: 1; }
+    .accent { stroke: #7dcfff; stroke-width: 1.5; }
+    .reticle { stroke: #414868; stroke-width: 1; fill: none; }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    .blink { animation: pulse 2.2s ease-in-out infinite; }
+
+    @keyframes glitchFlash {
+      0%, 92%, 100% { opacity: 0; }
+      93% { opacity: 0.65; }
+      94.5% { opacity: 0; }
+      96% { opacity: 0.5; }
+      97% { opacity: 0; }
+    }
+
+    @keyframes scan {
+      0% { transform: translateY(0px); opacity: 0; }
+      15% { opacity: 0.14; }
+      85% { opacity: 0.14; }
+      100% { transform: translateY(156px); opacity: 0; }
+    }
+    .scanner { fill: #7dcfff; animation: scan 5.5s linear infinite; }
+  </style>
+
+  
+  <rect x="0.5" y="0.5" width="859" height="219" rx="6" class="bg" />
+
+  
+  <rect x="24" y="34" width="812" height="1.5" class="scanner" />
+
+  
+  <line x1="24" y1="34" x2="836" y2="34" class="line" />
+  <text x="24" y="23" class="meta">DOSSIER // 0x48554152</text>
+  <rect x="210" y="13" width="6" height="11" fill="#f7768e" class="blink" />
+  <text x="224" y="23" class="tag">CLASSIFIED</text>
+  <text x="836" y="23" text-anchor="end" class="meta-bright">SECTOR: SEC-OPS</text>
+
+  
+  <path d="M24 58 L24 46 L36 46" class="accent" />
+  <path d="M836 58 L836 46 L824 46" class="accent" />
+  <path d="M24 162 L24 174 L36 174" class="accent" />
+  <path d="M836 162 L836 174 L824 174" class="accent" />
+
+  
+  <circle cx="430" cy="110" r="76" class="reticle" stroke-dasharray="4 8" opacity="0.35" />
+  <line x1="24" y1="110" x2="100" y2="110" class="line" stroke-dasharray="3 5" />
+  <line x1="760" y1="110" x2="836" y2="110" class="line" stroke-dasharray="3 5" />
+
+  
+  <text x="434" y="122" text-anchor="middle" class="title-glitch">HUARITEX</text>
+  <text x="441" y="125" text-anchor="middle" class="title-wire">HUARITEX</text>
+  <text x="437" y="122" text-anchor="middle" class="title-main">HUARITEX</text>
+
+  <text x="430" y="150" text-anchor="middle" class="subtitle">[ PURPLE TEAMING · OSINT · AI AUTOMATION ]</text>
+
+  
+  <text x="36" y="72" class="meta">LOC // BO-SCZ</text>
+  <text x="36" y="88" class="meta">ENV // ARCH-CACHY</text>
+
+  
+  <text x="824" y="72" text-anchor="end" class="meta">STATUS // ACTIVE</text>
+  <text x="824" y="88" text-anchor="end" class="meta">CLR // LVL-4</text>
+
+  
+  <line x1="24" y1="186" x2="836" y2="186" class="line" />
+
+  <g transform="translate(24, 194)" fill="#565f89">
+    <rect x="0" y="0" width="2" height="14" />
+    <rect x="4" y="0" width="1" height="14" />
+    <rect x="7" y="0" width="3" height="14" />
+    <rect x="12" y="0" width="1" height="14" />
+    <rect x="16" y="0" width="2" height="14" />
+    <rect x="21" y="0" width="4" height="14" />
+    <rect x="27" y="0" width="1" height="14" />
+    <rect x="30" y="0" width="2" height="14" />
+    <rect x="35" y="0" width="1" height="14" />
+    <rect x="38" y="0" width="3" height="14" />
+    <rect x="43" y="0" width="2" height="14" />
+    <rect x="48" y="0" width="1" height="14" />
+    <rect x="52" y="0" width="2" height="14" />
+    <rect x="57" y="0" width="4" height="14" />
+    <rect x="64" y="0" width="1" height="14" />
+    <rect x="68" y="0" width="2" height="14" />
+    <rect x="73" y="0" width="3" height="14" />
+    <rect x="79" y="0" width="1" height="14" />
+  </g>
+  <text x="114" y="205" class="meta">ID: SEBASTIAN G. // SOFTWARE ENG.</text>
+  <text x="836" y="205" text-anchor="end" class="meta">SIG: <tspan fill="#9ece6a">VERIFIED</tspan></text>
+</svg>
