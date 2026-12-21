@@ -58,7 +58,9 @@
   <img src="https://img.shields.io/badge/Kali%20Linux-1a1b27?style=flat-square&logo=kalilinux&logoColor=bb9af7" alt="Kali Linux" />
   <img src="https://img.shields.io/badge/Cursor%20%2F%20VSCode-1a1b27?style=flat-square&logo=visualstudiocode&logoColor=c0caf5" alt="Cursor / VSCode" />
 </div>
-
+<div align="center">
+  <img src="./assets/languages-card.svg" width="95%" alt="Languages Telemetry" />
+</div>
 <br />
 
 | Category | Tools |
