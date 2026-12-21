@@ -1,0 +1,95 @@
+<svg width="720" height="310" viewBox="0 0 720 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #1a1b27; stroke: #2f3549; stroke-width: 1.5; }
+    .ascii { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 13px; fill: #7aa2f7; font-weight: 700; white-space: pre; }
+    .ascii-cyan { fill: #7dcfff; }
+    .title { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 14px; font-weight: 700; }
+    .key { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12.5px; fill: #7dcfff; font-weight: 700; }
+    .val { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12.5px; fill: #c0caf5; }
+    .dim { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12px; fill: #565f89; }
+    .prompt { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12px; fill: #9ece6a; font-weight: 700; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1s step-end infinite; fill: #bb9af7; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .info { animation: fadeIn 0.8s ease-out forwards; }
+  </style>
+
+  
+  <rect x="1" y="1" width="718" height="308" rx="12" class="bg" />
+
+  
+  <circle cx="24" cy="24" r="5" fill="#f7768e" />
+  <circle cx="42" cy="24" r="5" fill="#e0af68" />
+  <circle cx="60" cy="24" r="5" fill="#9ece6a" />
+  <text x="82" y="28" class="dim">sebastian@cachyos — fastfetch</text>
+  <line x1="1" y1="44" x2="719" y2="44" stroke="#24283b" stroke-width="1" />
+
+  
+  <g transform="translate(36, 86)">
+    <text x="0" y="0" class="ascii" xml:space="preserve">          /\</text>
+    <text x="0" y="18" class="ascii" xml:space="preserve">         /  \</text>
+    <text x="0" y="36" class="ascii" xml:space="preserve">        /\   \</text>
+    <text x="0" y="54" class="ascii ascii-cyan" xml:space="preserve">       /      \</text>
+    <text x="0" y="72" class="ascii ascii-cyan" xml:space="preserve">      /   ,,   \</text>
+    <text x="0" y="90" class="ascii" xml:space="preserve">     /   |  |  -\</text>
+    <text x="0" y="108" class="ascii" xml:space="preserve">    /_-''    ''-_\</text>
+    <text x="16" y="140" class="dim">CachyOS • Arch</text>
+  </g>
+
+  
+  <line x1="230" y1="62" x2="230" y2="256" stroke="#24283b" stroke-width="1" />
+
+  
+  <g transform="translate(256, 78)" class="info">
+    <text x="0" y="0" class="title">
+      <tspan fill="#bb9af7">sebastian</tspan><tspan fill="#565f89">@</tspan><tspan fill="#7aa2f7">huaritex</tspan>
+    </text>
+    <text x="0" y="16" class="dim">──────────────────────────────────────</text>
+
+    <text x="0" y="38" class="key">OS</text>
+    <text x="80" y="38" class="val">CachyOS / Arch Linux + BlackArch</text>
+
+    <text x="0" y="58" class="key">WM</text>
+    <text x="80" y="58" class="val">Hyprland (Wayland)</text>
+
+    <text x="0" y="78" class="key">Editor</text>
+    <text x="80" y="78" class="val">Cursor / VSCode / Neovim</text>
+
+    <text x="0" y="98" class="key">Shell</text>
+    <text x="80" y="98" class="val">Bash / Zsh</text>
+
+    <text x="0" y="118" class="key">Stack</text>
+    <text x="80" y="118" class="val">Python · Go · Rust · TS · C++</text>
+
+    <text x="0" y="138" class="key">Focus</text>
+    <text x="80" y="138" class="val">Purple Teaming · AI Automation</text>
+
+    <text x="0" y="158" class="key">Uptime</text>
+    <text x="80" y="158" class="val">Software Eng. &amp; Sec Research</text>
+
+    
+    <g transform="translate(0, 178)">
+      <rect x="0" y="0" width="24" height="14" rx="3" fill="#1a1b27" stroke="#414868" stroke-width="1" />
+      <rect x="30" y="0" width="24" height="14" rx="3" fill="#f7768e" />
+      <rect x="60" y="0" width="24" height="14" rx="3" fill="#9ece6a" />
+      <rect x="90" y="0" width="24" height="14" rx="3" fill="#e0af68" />
+      <rect x="120" y="0" width="24" height="14" rx="3" fill="#7aa2f7" />
+      <rect x="150" y="0" width="24" height="14" rx="3" fill="#bb9af7" />
+      <rect x="180" y="0" width="24" height="14" rx="3" fill="#7dcfff" />
+      <rect x="210" y="0" width="24" height="14" rx="3" fill="#c0caf5" />
+    </g>
+  </g>
+
+  
+  <line x1="1" y1="274" x2="719" y2="274" stroke="#24283b" stroke-width="1" />
+  <text x="24" y="295" class="prompt">sebastian@cachyos:~$</text>
+  <rect x="188" y="284" width="8" height="14" rx="1" class="cursor" />
+</svg>
