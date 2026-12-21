@@ -1,35 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=180&section=header&text=Huaritex&fontSize=64&fontColor=c0caf5&fontAlignY=38&desc=Software%20Engineering%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20AI%20Automation&descAlignY=62&descSize=18&descColor=7dcfff" width="100%" alt="Huaritex Header" />
-
-  <a href="https://github.com/Huaritex">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=680&lines=sebastian%40cachyos%3A~%24+whoami+%E2%86%92+Huaritex;Purple+Teaming+%7C+Malware+Analysis+%7C+OSINT;Building+AI-Driven+Security+Automation;CachyOS+%2F+Arch+%2B+Hyprland+%2B+BlackArch+Toolsets" alt="Typing SVG" />
-  </a>
-
-  <p>
-    <!-- CAMBIAR: reemplaza con tu URL real de LinkedIn -->
-    <a href="https://www.linkedin.com/in/tu-usuario/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=flat-square&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
-    </a>
-    <a href="https://x.com/huaritex" target="_blank">
-      <img src="https://img.shields.io/badge/X-1a1b27?style=flat-square&logo=x&logoColor=c0caf5" alt="X" />
-    </a>
-    <a href="https://www.youtube.com/@Huaritex-y4d" target="_blank">
-      <img src="https://img.shields.io/badge/YouTube-1a1b27?style=flat-square&logo=youtube&logoColor=f7768e" alt="YouTube" />
-    </a>
-    <!-- CAMBIAR: reemplaza con tu ID numérico de Discord -->
-    <a href="https://discord.com/users/TU_ID_NUMERICO" target="_blank">
-      <img src="https://img.shields.io/badge/Discord-1a1b27?style=flat-square&logo=discord&logoColor=bb9af7" alt="Discord" />
-    </a>
-    <a href="https://www.instagram.com/huaritex/" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-1a1b27?style=flat-square&logo=instagram&logoColor=ff9e64" alt="Instagram" />
-    </a>
-    <a href="https://open.spotify.com/user/virtualgt20" target="_blank">
-      <img src="https://img.shields.io/badge/Spotify-1a1b27?style=flat-square&logo=spotify&logoColor=9ece6a" alt="Spotify" />
-    </a>
-    <a href="mailto:huaritex@gmail.com">
-      <img src="https://img.shields.io/badge/Email-1a1b27?style=flat-square&logo=gmail&logoColor=7dcfff" alt="Email" />
-    </a>
-  </p>
+  <img src="./assets/header.svg?v=3" width="100%" alt="Huaritex Tactical Dossier" />
 </div>
 
 ---
