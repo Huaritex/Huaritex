@@ -1,0 +1,106 @@
+<svg width="720" height="295" viewBox="0 0 720 295" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #1a1b27; stroke: #2f3549; stroke-width: 1.5; }
+    .header { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 13px; fill: #7aa2f7; font-weight: 700; }
+    .sub { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 11px; fill: #565f89; }
+    .label { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12.5px; fill: #c0caf5; font-weight: 600; }
+    .pct { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12px; fill: #7dcfff; }
+    .track { fill: #24283b; }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .dot-pulse { animation: pulse 2s ease-in-out infinite; }
+
+    @keyframes fillPy { from { width: 0px; } to { width: 340px; } }
+    @keyframes fillGo { from { width: 0px; } to { width: 250px; } }
+    @keyframes fillRs { from { width: 0px; } to { width: 225px; } }
+    @keyframes fillTs { from { width: 0px; } to { width: 270px; } }
+    @keyframes fillCpp { from { width: 0px; } to { width: 210px; } }
+    @keyframes fillSh { from { width: 0px; } to { width: 285px; } }
+
+    .bar-py { animation: fillPy 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .bar-go { animation: fillGo 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .bar-rs { animation: fillRs 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .bar-ts { animation: fillTs 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .bar-cpp { animation: fillCpp 1.45s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .bar-sh { animation: fillSh 1.25s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  </style>
+
+  
+  <rect x="1" y="1" width="718" height="293" rx="12" class="bg" />
+
+  
+  <circle cx="24" cy="24" r="5" fill="#f7768e" />
+  <circle cx="42" cy="24" r="5" fill="#e0af68" />
+  <circle cx="60" cy="24" r="5" fill="#9ece6a" />
+  <text x="82" y="28" class="header">~/stack/languages.telemetry</text>
+  <circle cx="678" cy="24" r="4" fill="#9ece6a" class="dot-pulse" />
+  <text x="688" y="28" class="sub" text-anchor="start">LIVE</text>
+  <line x1="1" y1="44" x2="719" y2="44" stroke="#24283b" stroke-width="1" />
+
+  
+  <text x="28" y="78" class="label">Python</text>
+  <text x="150" y="78" class="sub">Automation / Security / AI</text>
+  <rect x="330" y="66" width="350" height="14" rx="7" class="track" />
+  <rect x="330" y="66" width="0" height="14" rx="7" fill="url(#g-py)" class="bar-py" />
+
+  
+  <text x="28" y="114" class="label">Bash / Shell</text>
+  <text x="150" y="114" class="sub">Linux / CachyOS / Scripting</text>
+  <rect x="330" y="102" width="350" height="14" rx="7" class="track" />
+  <rect x="330" y="102" width="0" height="14" rx="7" fill="url(#g-sh)" class="bar-sh" />
+
+  
+  <text x="28" y="150" class="label">TypeScript</text>
+  <text x="150" y="150" class="sub">Next.js / Web Tooling</text>
+  <rect x="330" y="138" width="350" height="14" rx="7" class="track" />
+  <rect x="330" y="138" width="0" height="14" rx="7" fill="url(#g-ts)" class="bar-ts" />
+
+  
+  <text x="28" y="186" class="label">Go</text>
+  <text x="150" y="186" class="sub">CLI / Networking / Concurrency</text>
+  <rect x="330" y="174" width="350" height="14" rx="7" class="track" />
+  <rect x="330" y="174" width="0" height="14" rx="7" fill="url(#g-go)" class="bar-go" />
+
+  
+  <text x="28" y="222" class="label">Rust</text>
+  <text x="150" y="222" class="sub">TUI / High-Performance Tools</text>
+  <rect x="330" y="210" width="350" height="14" rx="7" class="track" />
+  <rect x="330" y="210" width="0" height="14" rx="7" fill="url(#g-rs)" class="bar-rs" />
+
+  
+  <text x="28" y="258" class="label">C++ / SQL</text>
+  <text x="150" y="258" class="sub">Systems / Databases</text>
+  <rect x="330" y="246" width="350" height="14" rx="7" class="track" />
+  <rect x="330" y="246" width="0" height="14" rx="7" fill="url(#g-cpp)" class="bar-cpp" />
+
+  
+  <defs>
+    <linearGradient id="g-py" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7aa2f7" />
+      <stop offset="100%" stop-color="#7dcfff" />
+    </linearGradient>
+    <linearGradient id="g-sh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9ece6a" />
+      <stop offset="100%" stop-color="#73daca" />
+    </linearGradient>
+    <linearGradient id="g-ts" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bb9af7" />
+      <stop offset="100%" stop-color="#7aa2f7" />
+    </linearGradient>
+    <linearGradient id="g-go" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2ac3de" />
+      <stop offset="100%" stop-color="#7dcfff" />
+    </linearGradient>
+    <linearGradient id="g-rs" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff9e64" />
+      <stop offset="100%" stop-color="#f7768e" />
+    </linearGradient>
+    <linearGradient id="g-cpp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f7768e" />
+      <stop offset="100%" stop-color="#bb9af7" />
+    </linearGradient>
+  </defs>
+</svg>
