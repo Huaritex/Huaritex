@@ -16,8 +16,8 @@
     .cursor { animation: blink 1s step-end infinite; fill: #bb9af7; }
 
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(4px); }
-      to { opacity: 1; transform: translateY(0); }
+      from { opacity: 0; }
+      to { opacity: 1; }
     }
     .info { animation: fadeIn 0.8s ease-out forwards; }
   </style>
