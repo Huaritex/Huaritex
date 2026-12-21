@@ -36,6 +36,10 @@
 
 ### `~/about-me`
 
+<div align="center">
+  <img src="./assets/fastfetch.svg" width="95%" alt="Huaritex Fastfetch" />
+</div>
+
 - 🔭 **Building:** Advanced security tooling, OSINT pipelines, and modular automation scripts.
 - 🌱 **Deep-diving into:** **Malware Analysis**, **Purple Teaming**, and **AI-Driven Cybersecurity Automation**.
 - 🤖 **Workflow:** Local-first AI workflows (*Vibe Coding*) integrating tools like **Claude Code** and **Cursor** to accelerate security research and development.
