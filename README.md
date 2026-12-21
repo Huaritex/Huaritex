@@ -37,7 +37,7 @@
 ### `~/about-me`
 
 <div align="center">
-  <img src="./assets/fastfetch.svg" width="95%" alt="Huaritex Fastfetch" />
+  <img src="./assets/fastfetch.svg?v=2" width="720" alt="Huaritex Fastfetch" />
 </div>
 
 - 🔭 **Building:** Advanced security tooling, OSINT pipelines, and modular automation scripts.
