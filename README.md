@@ -84,10 +84,48 @@
   </picture>
 </div>
 
+---
+
+<div align="center">
+  <img src="./assets/footer-top.svg?v=1" width="100%" alt="Connect Header" />
+</div>
+
+<table align="center" width="100%" border="0" cellpadding="2" cellspacing="0">
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://x.com/huaritex" target="_blank">
+        <img src="./assets/btn-x.svg?v=1" width="100%" alt="X" />
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.youtube.com/@Huaritex-y4d" target="_blank">
+        <img src="./assets/btn-yt.svg?v=1" width="100%" alt="YouTube" />
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.instagram.com/huaritex/" target="_blank">
+        <img src="./assets/btn-ig.svg?v=1" width="100%" alt="Instagram" />
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://open.spotify.com/user/virtualgt20" target="_blank">
+        <img src="./assets/btn-sp.svg?v=1" width="100%" alt="Spotify" />
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="mailto:huaritex@gmail.com">
+        <img src="./assets/btn-mail.svg?v=1" width="100%" alt="Email" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="./assets/footer-bottom.svg?v=1" width="100%" alt="Footer Bottom" />
+</div>
+
 <br />
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Huaritex&label=PROFILE%20VIEWS&color=7aa2f7&labelColor=1a1b27&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Huaritex&label=VIEWS&color=e11d48&labelColor=0a0a0c&style=flat-square" alt="Profile Views" />
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=100&section=footer" width="100%" alt="Footer" />
