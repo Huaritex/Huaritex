@@ -1,0 +1,31 @@
+<svg width="860" height="54" viewBox="0 0 860 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0a0a0c; stroke: #222228; stroke-width: 1; }
+    .title { font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 4px; fill: #e4e4e7; }
+    .glitch { font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 4px; fill: #e11d48; opacity: 0; animation: g 4.5s infinite; }
+    .meta { font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 10px; fill: #52525b; letter-spacing: 2px; }
+
+    @keyframes g {
+      0%, 91%, 100% { opacity: 0; transform: translateX(0px); }
+      92% { opacity: 0.85; transform: translateX(-2px); }
+      93.5% { opacity: 0; }
+      95% { opacity: 0.7; transform: translateX(2px); }
+      96.5% { opacity: 0; }
+    }
+    @keyframes sweep {
+      0% { transform: translateX(0px); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { transform: translateX(740px); opacity: 0; }
+    }
+    .beam { fill: #e11d48; animation: sweep 5s linear infinite; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="859" height="53" rx="4" class="bg" />
+  <rect x="20" y="0.5" width="76" height="1.5" class="beam" />
+  <line x1="20" y1="16" x2="20" y2="38" stroke="#e11d48" stroke-width="2" />
+
+  <text x="38" y="32" class="glitch">CONNECT // HUARITEX</text>
+  <text x="40" y="32" class="title">CONNECT // HUARITEX</text>
+  <text x="836" y="31" text-anchor="end" class="meta">SELECT CHANNEL</text>
+</svg>
